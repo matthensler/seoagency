@@ -1,0 +1,64 @@
+# SEO Agency
+
+> An SEO agency helps people find a business through search engines and AI assistants. The work usually covers technical fixes, content, local listings, links earned from other sites, and measurement. Newer terms such as AEO (answer engine optimization) and GEO (generative engine optimization) describe making content easy for answer tools to find, understand and cite.
+
+SEO Agency helps businesses get found on Google, Bing and AI assistants with technical SEO, local SEO, content, ecommerce SEO, AEO, GEO, audits and clear reporting. Part of Playbook Group. Works remotely across the United States; no local offices.
+
+Contact: hello@playbookgroup.net
+Case studies and results: https://seoagency.company/case-studies/
+
+## Services
+- [Technical SEO](https://seoagency.company/services/technical-seo/): Technical SEO makes sure search engines can reach, read and understand your site. It covers indexing, site structure, speed, duplicate pages, structured data and what happens when pages move.
+- [Local SEO](https://seoagency.company/services/local-seo/): Local SEO helps a business appear in Google Maps, Bing Places and nearby searches. It depends on your business profile, reviews, local pages and consistent details, along with how close you are to the person searching.
+- [National SEO](https://seoagency.company/services/national-seo/): National SEO aims for searches that are not tied to a place. It takes a clear focus, strong pages on a subject and other sites that link to you because you are worth it.
+- [Ecommerce SEO](https://seoagency.company/services/ecommerce-seo/): Ecommerce SEO helps shoppers find your category and product pages. It deals with filters, near-duplicate products, stock changes, product data and copy that helps someone choose.
+- [SEO content](https://seoagency.company/services/content-seo/): SEO content answers a question so well that people stop looking. It starts with what your customers ask and adds what only you know: numbers, photos, examples and opinions.
+- [Answer engine optimization (AEO)](https://seoagency.company/services/aeo/): Answer engine optimization (AEO) means structuring pages so search engines and assistants can pull out a correct, direct answer. In practice: ask the real question, answer it in the first lines, then explain.
+- [Generative engine optimization (GEO)](https://seoagency.company/services/geo/): Generative engine optimization (GEO) helps AI assistants such as ChatGPT, Gemini, Copilot and Perplexity describe and recommend a business correctly. It relies on clear facts on your own site and consistent mentions on sites they trust.
+- [SEO audits](https://seoagency.company/services/seo-audits/): An SEO audit reviews your site, content, links and listings, and tells you what to fix first. A useful one is short, ranked by impact and written so your team can act on it.
+
+## Industries
+- [Local services](https://seoagency.company/industries/local-services/): Trades, clinics and shops
+- [Ecommerce brands](https://seoagency.company/industries/ecommerce-brands/): Stores with a catalog
+- [B2B companies](https://seoagency.company/industries/b2b-companies/): Long sales cycles, small audiences
+- [Healthcare providers](https://seoagency.company/industries/healthcare-providers/): Practices and clinics
+- [Multi-location businesses](https://seoagency.company/industries/multi-location-businesses/): Franchises, chains and groups
+- [Software and content companies](https://seoagency.company/industries/publishers-and-saas/): SaaS, publishers and marketplaces
+
+## Tools
+- [Organic search opportunity calculator](https://seoagency.company/tools/organic-search-opportunity-calculator/): Estimate the visits and customers you could gain from search.
+- [SEO and AI search health checklist](https://seoagency.company/tools/seo-health-checklist/): Twelve checks for Google, Bing and AI assistants.
+
+## Articles
+- [Is your website ready for AI search?](https://seoagency.company/blog/ai-search-readiness/): Say plainly who you are, what you do, where and for whom. Answer real questions in the first lines, and make sure other trusted sites agree with you.
+- [A local SEO audit you can do in an hour](https://seoagency.company/blog/local-seo-audit/): Look at your business profile, your reviews, your location pages and your listings, in that order.
+- [How to choose keywords that bring customers](https://seoagency.company/blog/choose-keywords/): Pick words that a buyer would use, that you can honestly answer, and that you have a chance of ranking for.
+- [How long does SEO take?](https://seoagency.company/blog/how-long-does-seo-take/): Fixes can show in weeks. New pages often take a few months. Competitive subjects can take a year. Anyone who promises a date is guessing.
+- [How to get a new website indexed by Google and Bing](https://seoagency.company/blog/get-indexed/): Verify the site in Search Console and Bing Webmaster Tools, submit your sitemap, link your pages together and earn a few real links.
+
+## Questions
+- What does SEO Agency do? SEO Agency helps businesses get found on Google, Bing and AI assistants with technical SEO, local SEO, content, ecommerce SEO, AEO, GEO, audits and clear reporting.
+- What is the difference between SEO, AEO and GEO? SEO helps you get found in search. AEO shapes pages so a direct answer can be lifted from them. GEO helps AI assistants describe and cite you correctly. The groundwork is mostly the same.
+- Do you guarantee first place? No. Nobody honest can. We show you what we will do, why, and what changed.
+- Do you work in my city? Yes, if you are in the United States. We work remotely with businesses and do not pretend to have local offices.
+- How much does it cost? It depends on what needs doing. Tell us what you want to change and we will come back with a clear scope and price.
+- Who owns the website and accounts? You do. Your domain, listings, ad accounts and data stay in your name.
+- Is technical SEO a one-time job? The first round is the biggest. Sites change, so it needs a regular check.
+- Will it raise rankings by itself? If something is broken, fixing it can help a lot. If nothing is, better content and links matter more.
+- What decides local rankings? Google names relevance, distance and prominence. You can work on the first and third.
+- Can we rank in a city where we have no office? In regular results, sometimes, with a truly useful page. On the map, distance makes it hard.
+- How long does it take? Usually six months or more for competitive subjects. We look for smaller wins on the way.
+- Do you buy links? No. It breaks Google’s rules and puts your site at risk.
+- Should every product have unique copy? Start with best sellers and high-margin items. Better category pages often matter more.
+- Do product feeds help? Yes. Accurate feeds support free listings, ads and some AI shopping answers.
+- Do you use AI to write? We may use it for research and drafts. People add knowledge, check facts and take responsibility.
+- How many articles do we need? Fewer, better ones. Improving ten old pages often beats writing thirty new ones.
+- Is AEO different from SEO? It overlaps heavily. Google says its AI features rely on the same basics as regular search.
+- Does it reduce clicks? Sometimes. Being named in the answer still puts you in the conversation.
+- Can you guarantee we will be recommended? No. Nobody controls those answers. We improve the facts and sources they draw on.
+- Do we need an llms.txt file? It is optional. Google says it is not needed for its AI features. Some other tools may read it.
+- How long does an audit take? Usually two to three weeks, depending on the size of the site.
+- Can our own team do the fixes? Yes. The audit is yours. We can help or stay out of the way.
+
+## Locations
+- [All 116 cities](https://seoagency.company/locations/)

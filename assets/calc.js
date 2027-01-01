@@ -1,0 +1,1 @@
+window.CALC={o:{a:['num',function({vol,now,goal,conv}){return vol*(goal-now)/100}],b:['num',function({vol,now,goal,conv}){return vol*now/100}],c:['num',function({vol,now,goal,conv}){return vol*goal/100}],d:['num',function({vol,now,goal,conv}){return vol*(goal-now)/100*conv/100}]},share:"{a} extra visits a month"};
