@@ -30,6 +30,7 @@ Case studies and results: https://seoagency.company/case-studies/
 - [SEO and AI search health checklist](https://seoagency.company/tools/seo-health-checklist/): Twelve checks for Google, Bing and AI assistants.
 
 ## Articles
+- [SEO or Google Ads: which should you do first?](https://seoagency.company/blog/seo-or-google-ads/): If you need customers this month, start with ads. If you can wait and want results that do not stop when spending does, start with SEO. Most small businesses do best by fixing the basics of both, then leaning on one.
 - [Is your website ready for AI search?](https://seoagency.company/blog/ai-search-readiness/): Say plainly who you are, what you do, where and for whom. Answer real questions in the first lines, and make sure other trusted sites agree with you.
 - [A local SEO audit you can do in an hour](https://seoagency.company/blog/local-seo-audit/): Look at your business profile, your reviews, your location pages and your listings, in that order.
 - [How to choose keywords that bring customers](https://seoagency.company/blog/choose-keywords/): Pick words that a buyer would use, that you can honestly answer, and that you have a chance of ranking for.
